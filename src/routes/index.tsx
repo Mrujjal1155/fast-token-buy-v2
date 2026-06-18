@@ -28,9 +28,11 @@ function Index() {
           <nav className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
             <a href="#features" className="hover:text-foreground transition">ফিচার</a>
             <a href="#how" className="hover:text-foreground transition">কীভাবে কাজ করে</a>
-            <a href="#community" className="hover:text-foreground transition">কমিউনিটি</a>
+            <Link to="/dashboard" className="hover:text-foreground transition">ড্যাশবোর্ড</Link>
           </nav>
-          <Button size="sm">শুরু করুন</Button>
+          <Button asChild size="sm">
+            <Link to="/dashboard">শুরু করুন</Link>
+          </Button>
         </div>
       </header>
 
