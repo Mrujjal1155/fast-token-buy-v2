@@ -21,7 +21,7 @@ function Index() {
         <div className="mx-auto max-w-6xl flex items-center justify-between px-6 py-4">
           <div className="flex items-center gap-2">
             <div className="h-9 w-9 rounded-full bg-primary flex items-center justify-center">
-              <Heart className="h-5 w-5 text-primary-foreground" fill="currentColor" />
+              <Coffee className="h-5 w-5 text-primary-foreground" />
             </div>
             <span className="font-semibold text-lg tracking-tight">Cozy Comfort Link</span>
           </div>
